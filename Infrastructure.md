@@ -1,5 +1,4 @@
-
-A list minimum necessary collection of tools.
+List minimum necessary collection of tools.
 <BR>
 1- Hand held wood milling machine.<BR>
 2- Electrical drill with portable Stand.<BR>

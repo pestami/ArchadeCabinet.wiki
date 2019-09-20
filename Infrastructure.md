@@ -1,4 +1,5 @@
-**A list minimum necessary collection of tools.**<BR>
+A list minimum necessary collection of tools.
+<BR>
 1- Hand held wood milling machine.<BR>
 2- Electrical drill with portable Stand.<BR>
 3- Electrical Screwdriver with a flexible shaft to screw in edges.<BR> 
@@ -8,7 +9,7 @@
 <BR>
 ----------------------------------------------------------------
 <BR>
-**Software**<BR>
+Software<BR>
 -
 1- Open Office<BR>
 2- FreeCAD<BR>

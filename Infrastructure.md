@@ -1,5 +1,5 @@
 **A list minimum necessary collection of tools.**
-1- Hand held wood milling machine.
+1- Hand held wood milling machine.<BR>
 2- Electrical drill with portable Stand.
 3- Electrical Screwdriver with a flexible shaft to screw in edges. 
 4- Jig saw.

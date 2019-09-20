@@ -1,5 +1,3 @@
-# Objectives
-
 The design should require minimal machining and labor.
 Dimensions of woodwork should not be less than 100 mm,
 this is the smallest dimension that DIY stores are willing to cut panels.

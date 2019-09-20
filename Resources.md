@@ -6,6 +6,7 @@ Software<BR>
 4- GNUCash<BR>
 5- Git Cola & GitKraken<BR>
 <BR>
+Equipment<BR>
 1- Hand held wood milling machine.<BR>
 2- Electrical drill with portable Stand.<BR>
 3- Electrical Screwdriver with a flexible shaft to screw in edges.<BR> 

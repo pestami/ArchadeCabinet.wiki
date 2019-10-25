@@ -9,6 +9,7 @@ The design is divided into:
 - The Frame
 - The Pedestal
 - The Marquee
+- The Sidewalls
 
 A modular design:
 1. Keyboard is self contained and can be removed, reused or modified.

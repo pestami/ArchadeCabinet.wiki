@@ -1,2 +1,2 @@
 Welcome to the ArchadeCabinet wiki!
-![Archade](C:\Users\sesa237770\Documents\ArchadeA\ArchadeCabinet\DEV-Sketches)
+![Archade](https://github.com/pestami/ArchadeCabinet/blob/master/DEV-Sketches/ArcadeCabinet.png)

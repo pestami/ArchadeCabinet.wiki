@@ -1,0 +1,3 @@
+![Controller Wiring](https://github.com/pestami/ArchadeCabinet/blob/master/DEF-Controler/Electrical_SwitchConnection_Pandora.jpg)
+
+<img src="https://github.com/pestami/ArchadeCabinet/blob/master/DEF-Controler/Electrical_SwitchConnection_Pandora.jpg" alt="Controller Wiring" width="500" height="600">

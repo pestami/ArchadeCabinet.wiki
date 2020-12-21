@@ -1,6 +1,6 @@
 
 
-Bill of Materials for Cabinet Design
+Bill of Materials Format
 <BR>
 
 +-Assembly<BR>

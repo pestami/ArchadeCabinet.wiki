@@ -1,15 +1,21 @@
 # Software<BR>
+<BR>
 1- Open Office<BR>
+.....Calc: BOM (Bill of materials), Purchasing BOM , Manufacturing BOM, Stock Control <BR>
+.....Calc: Gantt charts, Minute costs, labour costs <BR>
+.....Draw: Design sketches, Keyboard layouts, schamatics.<BR>
+<BR>
 2- FreeCAD<BR>
+.... 3D parts and assemblies, table driven dimensions,drawings, hole templates.<BR>
+<BR>
 3- LibreCAD<BR>
+....not used<BR>
+<BR>
 4- GNUCash<BR>
-5- Git Cola & GitKraken<BR>
+... Bookkeeping for one console as single project.<BR>
+... Bookkeeping, with OwnersEquity = Assets - Liabilities<BR>
+... Cash, equity, Orders, GoodsRecieved ,wages, Single sale.<BR>
 <BR>
-# Equipment<BR>
-1- Hand held wood milling machine.<BR>
-2- Electrical drill with portable Stand.<BR>
-3- Electrical Screwdriver with a flexible shaft to screw in edges.<BR> 
-4- Jig saw.<BR>
-5- Assortment of tool bits for drill and milling machine.<BR>
-6- Eye protectors or glasses without exception.<BR>
+5- GitKraken<BR>
 <BR>
+

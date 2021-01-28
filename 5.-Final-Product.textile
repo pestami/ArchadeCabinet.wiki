@@ -1,3 +1,3 @@
 
 
-<img src="https://github.com/pestami/ArchadeCabinet/blob/master/DEF-Controler/Electrical_SwitchConnection_Pandora.jpg" alt="Controller Wiring" width="400" height="300">
+<img src="https://github.com/pestami/ArchadeCabinet/Photo/Photos.png" alt="Controller Wiring" width="400" height="300">

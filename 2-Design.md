@@ -16,3 +16,5 @@ A modular design:
 2. The "Body" serves as a frame or Chassis for mounting all components.
 3. The side walls are fabricated separately using preferably the traditional T-mold.
 4. The "pedestal" is also separate and can be customized as preferred.
+
+![Archade](https://github.com/pestami/ArchadeCabinet/blob/master/DEV-Sketches/ArcadeCabinet.png)

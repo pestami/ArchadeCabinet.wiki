@@ -1,16 +1,16 @@
 ### Bill of Materials Format
 <BR>
-1 The BarTop<BR>
-----1.1 The Marquee<BR>
-----1.2 The Sidewalls<BR><BR>
+1- BarTop<BR>
+----1.1 Marquee / Roof<BR>
+----1.2 Sidewalls<BR><BR>
 
-2-The Monitor Frame
+2- Monitor Frame
 <BR><BR>
 
-3-The Pedestal
+3- Pedestal
 <BR><BR>
 
-4-The Keyboard
+4- Keyboard
 <BR>
 
 

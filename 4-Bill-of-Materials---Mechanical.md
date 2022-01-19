@@ -1,17 +1,6 @@
-### Bill of Materials Format
+### Bill of Materials:
 <BR>
-1- BarTop<BR>
-----1.1 Marquee / Roof<BR>
-----1.2 Sidewalls<BR><BR>
-
-2- Monitor Frame
-<BR><BR>
-
-3- Pedestal
-<BR><BR>
-
-4- Keyboard
-<BR>
+![Archade](https://github.com/pestami/ArchadeCabinet/blob/master/Photo/DEF_Publications/BOM_Mechanical_Diagrams.png)
 
 
 

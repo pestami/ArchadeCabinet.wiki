@@ -1,17 +1,16 @@
 
 
-Bill of Materials Format
+### Bill of Materials Format
 <BR>
+1-The BarTop<BR>
+1.1--The Marquee<BR>
+1.2--The Sidewalls<BR><BR>
 
-+-Assembly<BR><BR>
+2-The Monitor Frame<BR><BR>
 
-The Marquee<BR>
-The BarTop<BR>
-The Sidewalls<BR>
+3-The Pedestal<BR><BR>
 
-The Frame<BR><BR>
-The Pedestal<BR><BR>
-The Keyboard<BR>
+4-The Keyboard<BR>
 
 
 
